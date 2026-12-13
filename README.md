@@ -22,7 +22,7 @@ Last Updated ~ 13 Dec, 2026
 
 
 25\. Advent Of Cyber- Day12 (TryHackMe)
-![CTF_done SS](<.\screenshots\Screenshot 2026-12-13 180933.png>)
+<img width="1056" height="716" alt="Screenshot 2026-12-13 180933" src="https://github.com/user-attachments/assets/7e32ffd1-ae4d-4039-b854-9d08f05b1b4c" />
 <br>
 <br> 
 24\. Advent Of Cyber- Day3 (TryHackMe)
