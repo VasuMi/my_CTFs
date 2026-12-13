@@ -27,22 +27,18 @@ Last Updated ~ 13 Dec, 2026
 <br> 
 24\. Advent Of Cyber- Day3 (TryHackMe)
 <img width="1252" height="680" alt="Screenshot 2026-12-13 172056" src="https://github.com/user-attachments/assets/716964b2-a980-4d22-82e5-b4f104a636b6" />
-
 <br>
 <br>
 23\. Advent Of Cyber- Day2 (TryHackMe)
 <img width="353" height="272" alt="Screenshot 2026-12-13 225620" src="https://github.com/user-attachments/assets/ef8461bd-a7c6-412c-8e0c-7627fb115f89" />
-
 <br>
 <br>
 22\. Advent Of Cyber- Day1 (TryHackMe)
 <img width="428" height="342" alt="Screenshot 2026-12-13 225549" src="https://github.com/user-attachments/assets/74b10054-4472-4a52-8649-6ae34f764004" />
-
 <br>
 <br>
 21\. PW Crack 5 (CyLab)
 <img width="923" height="807" alt="Screenshot 2026-12-13 205325" src="https://github.com/user-attachments/assets/b744bade-bd53-4759-b590-cfbec3caefe5" />
-
 <br>
 <br>
 20\. PW Crack 4 (CyLab)
