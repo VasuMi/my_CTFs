@@ -107,7 +107,6 @@ Last Updated ~ 13 Dec, 2026
 <br> 
 0\. Introduction to CryptoHack-10 lessons completed (CryptoHack)
 <img width="305" height="611" alt="Screenshot 2026-12-13 203837" src="https://github.com/user-attachments/assets/1f803c7e-ed93-4ece-8069-50ded56fdf0f" />
-
 <br>
 <br>
 00\. CyberChef Practice with CryptoHack
