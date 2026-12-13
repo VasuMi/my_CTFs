@@ -43,22 +43,18 @@ Last Updated ~ 13 Dec, 2026
 <br>
 20\. PW Crack 4 (CyLab)
 <img width="922" height="772" alt="Screenshot 2026-12-13 205252" src="https://github.com/user-attachments/assets/6caa9006-d736-48ec-9ef2-8ccf66784f91" />
-
 <br>
 <br>
 19\. PW Crack 3 (CyLab)
 <img width="910" height="773" alt="Screenshot 2026-12-13 205235" src="https://github.com/user-attachments/assets/4479f5a1-9717-447a-935c-132f4b09bef6" />
-
 <br>
 <br>
 18\. PW Crack 2 (CyLab)
 <img width="880" height="753" alt="Screenshot 2026-12-13 205212" src="https://github.com/user-attachments/assets/c31b201f-4da7-4ef5-9cf1-45ce95d4b93a" />
-
 <br>
 <br>
 17\. PW Crack 1 (CyLab)
 <img width="921" height="752" alt="Screenshot 2026-12-13 205139" src="https://github.com/user-attachments/assets/4646f685-0266-4cb9-8b51-ba22f414216e" />
-
 <br>
 <br>
 16\. where are the robots (CyLab)
