@@ -7,13 +7,8 @@ Hii ..Welcome to my CTF world. This repository is my personal space to keep trac
 <br>
 
 ### 🚩 Total CTFs Completed  🚩
-<<<<<<< HEAD
       <!-- CTF_COUNT -->
             **33**
-=======
-
-            **31**
->>>>>>> 2029892007738b29a3ac88d3eab4010f4bfff5da
 
 <br>
 <br>
