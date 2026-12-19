@@ -3,7 +3,8 @@
 A personal log of CTF challenges I've completed across different platforms.
 
 ### Total CTFs Completed
-**27**
+<!-- CTF_COUNT -->
+**31**
 
 ### How it works
 - Add every completed challenge to `ctf_log.csv`.

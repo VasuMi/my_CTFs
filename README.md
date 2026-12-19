@@ -7,8 +7,8 @@ Hii ..Welcome to my CTF world. This repository is my personal space to keep trac
 <br>
 
 ### 🚩 Total CTFs Completed  🚩
-
-            **27**
+      <!-- CTF_COUNT -->
+            **33**
 
 <br>
 <br>
